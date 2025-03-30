@@ -32,6 +32,8 @@ morphdict = {
       "ISP" : "Mood=Indir",
       "SUBJ" : "Mood=Subj",
 
+      "EVID" : "Evident=Nfh",
+
       "INCL" : "Clusivity=In",
       "EXCL" : "Clusivity=Ex",
 
@@ -75,6 +77,7 @@ morphdict = {
       "P" : "NounType=Proc",
       "I" : "NounType=Ing",
       "VRB" : "NounType=Deverb",
+      "COLL" : "NumType=Collective",
       
 #      "AUX" : "VerbType=Aux",
 
