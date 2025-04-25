@@ -16,6 +16,7 @@ morphdict = {
       "ATR" : "VerbForm=Part",
 
       "SG" : "Number=Sing",
+      "DU" : "Number=Dual",
       "PL" : "Number=Plur",
 
       "1" : "Person=1",
@@ -27,6 +28,7 @@ morphdict = {
       "IMP" : "Mood=Imp",
       "COND" : "Mood=Cnd",
       "HORT" : "Mood=Hort",
+      "JUSS" : "Mood=Jus",
       "PROB" : "Mood=Prob",
       "PROH" : "Mood=Proh",
       "ISP" : "Mood=Indir",
