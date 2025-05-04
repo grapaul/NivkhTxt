@@ -81,6 +81,6 @@ morphdict = {
       "VRB" : "NounType=Deverb",
       "COLL" : "NumType=Collective",
       
-#      "AUX" : "VerbType=Aux",
+      "AUX" : "VerbType=Aux",
 
       }
