@@ -339,8 +339,8 @@
 # парвытнан – вечером; парвайводь – клониться к вечеру; Н-О: parvət – be.evening
 # Converbs in -ivo/-jvo/-vo descend from aspectual forms in -ivi-/-jvi-/-ivu-/-jvu- (subdialectal variants) which are also used as finite predicates, but they are formed from verbs of motion and from forty qualitative verbs only (see Otaina 1978: 88–89). 
 
-59>	Имг,	ный		ви-гу-т,			муспы	лыт-т				ӈы-гу-дь-гу.
-59<	они		залив	идти-CAUS-CONV.3.PL	берег	делать-CONV.3.PL	быть.тёмным-CAUS-IND-PL
+59>	Имг,	ный		ви-гу-т,			муспы	лыт-т				ӈыу-дь-гу.
+59<	они		залив	идти-CAUS-CONV.3.PL	берег	делать-CONV.3.PL	быть.тёмным-IND-PL
 59=	Дойдя до залива, на берегу встали, заночевали.
 # муспи, ыр̌кыр̌ - берег, причал; ный — коса / залив
 # ӈыўд - потемнеть (например, о времени суток), ӈыўгуд/ӈыгуд - затемнять, делать тёмным (Санги)
