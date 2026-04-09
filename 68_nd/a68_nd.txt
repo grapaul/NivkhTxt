@@ -1,3 +1,11 @@
+title_n=К‘еӄғе, няӻр̌ке
+title_r=Лис и мышонок
+genre=Предание
+dialect=
+author=
+interviewer=
+date=
+
 0>	к’еӄ-ғе		няӻр̌-ке
 0<	лис-COM		мышонок-COM
 0=	Лис и мышонок
