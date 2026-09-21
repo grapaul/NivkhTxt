@@ -5,6 +5,7 @@ dialect=Амурский
 author=В.Ф. Иванова-Акиляк
 interviewer=Г.Д. Лок, Х. Шираиши 
 date=07.07.2001
+source=Shiraishi H. Sound Materials of the Nivkh Language, 2002–2015. http://ext-web.edu.sgu.ac.jp/hidetos/HTML/SMNStitle.html
 
 0>	к'ыск
 0<	кошка

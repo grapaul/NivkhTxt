@@ -4,7 +4,8 @@ genre=Сказка
 dialect=Сахалинский
 author=Р. М. Талина
 interviewer=Р. М. Талина
-date=2000+
+date=01.01.2004
+source=Р. М. Талина, "Речь на сахалинско-нивхском языкее", 2024. https://www.atlaskmns.ru/page/ru/lang_nivhi_sahalin_all.html 
 
 1>	во			н-яӄр-ух	р̌аӈӷ	н-енӈ	фи-р̌					ӿунв-д
 1<	стойбище	один-CL-ABL	женщина	один-CL	находиться-CONV.3.SG	жить-IND

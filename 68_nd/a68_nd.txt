@@ -4,7 +4,8 @@ genre=Предание
 dialect=
 author=
 interviewer=
-date=
+date=01.04.2022
+source=Газета «Нивх диф» («Нивхское слово»). https://morningislands.ru/
 
 0>	к’еӄ-ғе		няӻр̌-ке
 0<	лиса-COM	крыса-COM

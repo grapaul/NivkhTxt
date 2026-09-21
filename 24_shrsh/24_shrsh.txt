@@ -5,6 +5,7 @@ dialect=Амурский
 author=В.Ф. Иванова-Акиляк, О.А.Няван
 interviewer=Г.Д. Лок, Х. Шираиши
 date=22.04.2001
+source=Shiraishi H. Sound Materials of the Nivkh Language, 2002–2015. http://ext-web.edu.sgu.ac.jp/hidetos/HTML/SMNStitle.html
 
 1> ӿуру-р				лорло-р̌				ка-йву-ра-ни
 1< быть.везде-CONV.3.SG	цепляться-CONV.3.SG	идти.вниз-PROG-COORD.3.SG-FOC

@@ -5,6 +5,7 @@ dialect=Амурский
 author=Л.И.Югайн, Г.Д. Лок
 interviewer=Х. Шираиши
 date=20.08.2006
+source=Shiraishi H. Sound Materials of the Nivkh Language, 2002–2015. http://ext-web.edu.sgu.ac.jp/hidetos/HTML/SMNStitle.html
 
 1>	[ГЛ:]	ныух		яӈ-гу-р̌						чи		лаӈр	ӈыӈ-д-лю
 1<			сегодня		что.делать-CAUS-CONV.2.SG	ты		нерпа	промышлять-IND-INDEF

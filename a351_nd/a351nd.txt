@@ -4,7 +4,8 @@ genre=Публицистика
 dialect=Амурский
 author=А. В. Хурьюн
 interviewer=А. В. Хурьюн
-date=2010-е
+date=01.01.2010
+source=Газета «Нивх диф» («Нивхское слово»). https://morningislands.ru/
 
 1>	к’инғу-ла			 	яма-ф	 		п’-ылғ-дь
 1<	быть.красивым-ATR		смотреть-NMN:L	REFL-открывать-NMN:P

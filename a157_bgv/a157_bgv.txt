@@ -4,7 +4,8 @@ genre=Выступление
 dialect=Амурский
 author=А. Бугаева
 interviewer=Е. Ю. Груздева
-date=2019
+date=01.01.2019
+source=E. Gruzdeva, A. Bugaeva. A unique linguistic text in Nivkh by A. A. Yushkina // Journal of Ainu and Indigenous Studies. 2022. No. 02. Pp. 161–223.
 
 1>	Ӄоӄр		ла-фи-ӈ				нивх-гу		эна-гу-т
 1<	вниз.по.течению	Амур-находиться-NMN:A	человек-PL	быть.иным-CAUS-CONV.3.PL
