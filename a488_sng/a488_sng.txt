@@ -2,8 +2,8 @@ title_n=
 title_r=О сотворении мира
 genre=Сказка
 dialect=Сахалинский
-author=В. М. Санги
-interviewer=В. М. Санги
+author=В.М. Санги
+interviewer=В.М. Санги
 date=01.01.1989
 source=В. М. Санги. Песнь о нивхах. М.: Современник, 1989.
 

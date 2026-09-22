@@ -2,8 +2,8 @@ title_n=Ӄоӄр лафиӈ	нивхгу энагут итть фурта, ӿо�
 title_r=Об особенностях нижнеамурского говора и о применении этого говора в учебных пособиях
 genre=Выступление
 dialect=Амурский
-author=А. Бугаева
-interviewer=Е. Ю. Груздева
+author=А.А. Юшкина
+interviewer=Е.Ю. Груздева, А. Бугаева
 date=01.01.2019
 source=E. Gruzdeva, A. Bugaeva. A unique linguistic text in Nivkh by A. A. Yushkina // Journal of Ainu and Indigenous Studies. 2022. No. 02. Pp. 161–223.
 

@@ -2,8 +2,8 @@ title_n=Ӄалмво тезла ӈызит
 title_r=Легенда о Кальме
 genre=Стихотворение
 dialect=Амурский
-author=Дмитрий Вайзгун
-interviewer=Дмитрий Вайзгун
+author=Д. Вайзгун
+interviewer=Д. Вайзгун
 date=01.01.2018
 source=Д. Вайзгун. Нивхский язык. Стихи. https://stihi.ru/2018/04/26/1015 
 

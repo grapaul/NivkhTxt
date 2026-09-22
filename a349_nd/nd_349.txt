@@ -2,8 +2,8 @@ title_n=Губернатор Курӈ ӿыскла п’иӈгу муғвке п
 title_r=Поздравление губернатора
 genre=Публицистика
 dialect=Амурский
-author=А. В. Хурьюн
-interviewer=А. В. Хурьюн
+author=А.В. Хурьюн
+interviewer=А.В. Хурьюн
 date=01.08.2022
 source=Газета «Нивх диф» («Нивхское слово»). https://morningislands.ru/
 

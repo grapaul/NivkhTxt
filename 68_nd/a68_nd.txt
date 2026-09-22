@@ -2,8 +2,8 @@ title_n=К‘еӄғе, няӻр̌ке
 title_r=Лис и мышонок
 genre=Предание
 dialect=Амурский
-author=
-interviewer=
+author=А.В. Хурьюн
+interviewer=А.В. Хурьюн
 date=01.04.2022
 source=Газета «Нивх диф» («Нивхское слово»). https://morningislands.ru/
 
